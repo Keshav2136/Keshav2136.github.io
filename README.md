@@ -1,5 +1,5 @@
 # Welcome to the portfolio
 
-Making websites and learning web developing
+Java Spring Boot, C++, OOP, system design
 
 ![Hackathon](/index/images/6.jpeg)
